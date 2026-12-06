@@ -1,0 +1,195 @@
+# ArtBot knowledge base
+#
+# INTENT;   starts a new intent
+# TOKENS;   comma-separated keywords that identify it
+# RESPONSE; one possible answer (one line each, picked at random)
+#
+# Blank lines and lines starting with # are ignored.
+
+INTENT;Greeting
+TOKENS;hello,hi,hey,greetings,howdy,morning,afternoon,evening
+RESPONSE;Hello! I'm ArtBot. Ask me about the characteristics, artists, period, famous works or origin of the Renaissance, Baroque, Impressionism, Expressionism, Cubism or Surrealism.
+RESPONSE;Hi! I can talk about six art movements: Renaissance, Baroque, Impressionism, Expressionism, Cubism and Surrealism. What would you like to know?
+
+INTENT;Thanks
+TOKENS;thanks,thank,thx,cheers
+RESPONSE;You're welcome! Feel free to ask about another movement.
+RESPONSE;No problem! I'm here if you have any other questions about art.
+
+INTENT;Help
+TOKENS;help,topic,topics,know,options,menu
+RESPONSE;I know about six movements: Renaissance, Baroque, Impressionism, Expressionism, Cubism and Surrealism. For each one I can tell you the characteristics, the artists, the period, famous works and where it started. For example: "who were the Baroque artists?" or "when did Cubism begin?".
+
+# -----------------------------------------------------------------------------
+# Renaissance
+# -----------------------------------------------------------------------------
+
+INTENT;Characteristics of the Renaissance
+TOKENS;characteristic,characteristics,feature,features,style,technique,techniques,describe,tell,explain,about,renaissance
+RESPONSE;The Renaissance valued humanism, reason and the legacy of Greek and Roman antiquity. In painting, it is known for linear perspective, proportion, balanced compositions and the careful study of anatomy.
+RESPONSE;Hallmarks of the Renaissance include perspective, sfumato (soft transitions between light and shadow), realistic human figures, and religious and mythological themes treated with harmony.
+
+INTENT;Artists of the Renaissance
+TOKENS;artist,artists,painter,painters,sculptor,sculptors,who,painted,renaissance
+RESPONSE;The big names of the Renaissance are Leonardo da Vinci, Michelangelo, Raphael, Sandro Botticelli and Titian.
+RESPONSE;In Italy: Leonardo da Vinci, Michelangelo, Raphael and Botticelli. In northern Europe: Jan van Eyck and Albrecht Dürer.
+
+INTENT;Period of the Renaissance
+TOKENS;period,era,century,centuries,when,emerge,emerged,begin,began,end,ended,renaissance
+RESPONSE;The Renaissance spanned roughly the 14th to the 16th century, peaking between the late 15th and early 16th century (the High Renaissance).
+RESPONSE;It began around 1400 in Italy and lasted until the mid-16th century, when it gave way to Mannerism.
+
+INTENT;Works of the Renaissance
+TOKENS;work,works,painting,paintings,piece,pieces,artwork,artworks,masterpiece,masterpieces,famous,renaissance
+RESPONSE;Some Renaissance works: the Mona Lisa and The Last Supper (Leonardo da Vinci), the Sistine Chapel ceiling and the statue of David (Michelangelo), and The School of Athens (Raphael).
+RESPONSE;The Birth of Venus (Botticelli), The Creation of Adam (Michelangelo), the Mona Lisa (Leonardo da Vinci) and The Arnolfini Portrait (Jan van Eyck).
+
+INTENT;Origin of the Renaissance
+TOKENS;origin,origins,where,country,city,emerge,emerged,start,started,originate,originated,born,renaissance
+RESPONSE;The Renaissance began in Italy, especially in Florence, driven by wealthy patron families such as the Medici.
+RESPONSE;It was born in the Italian cities (Florence, then Rome and Venice) and spread across Europe to Flanders, Germany and France.
+
+# -----------------------------------------------------------------------------
+# Baroque
+# -----------------------------------------------------------------------------
+
+INTENT;Characteristics of the Baroque
+TOKENS;characteristic,characteristics,feature,features,style,technique,techniques,describe,tell,explain,about,baroque
+RESPONSE;The Baroque is known for drama, strong contrast between light and shadow (chiaroscuro), movement and intense emotion.
+RESPONSE;Exuberance, curved lines, diagonal compositions and dramatic religious themes, closely tied to the Catholic Counter-Reformation.
+
+INTENT;Artists of the Baroque
+TOKENS;artist,artists,painter,painters,sculptor,sculptors,who,painted,baroque
+RESPONSE;The main Baroque artists are Caravaggio, Rembrandt, Peter Paul Rubens, Diego Velázquez and the sculptor Gian Lorenzo Bernini.
+RESPONSE;In Europe: Caravaggio, Rembrandt, Rubens and Velázquez. In Brazil, the Minas Gerais Baroque had Aleijadinho and Mestre Ataíde.
+
+INTENT;Period of the Baroque
+TOKENS;period,era,century,centuries,when,emerge,emerged,begin,began,end,ended,baroque
+RESPONSE;The Baroque developed between the late 16th and mid-18th century, roughly from 1600 to 1750.
+RESPONSE;In Europe it dominated the 17th century. It reached Brazil later and peaked there in the 18th century, with the Minas Gerais Baroque.
+
+INTENT;Works of the Baroque
+TOKENS;work,works,painting,paintings,piece,pieces,artwork,artworks,masterpiece,masterpieces,famous,baroque
+RESPONSE;Famous Baroque works: The Calling of Saint Matthew (Caravaggio), The Night Watch (Rembrandt), Las Meninas (Velázquez) and The Ecstasy of Saint Teresa (Bernini).
+RESPONSE;In Brazil: Aleijadinho's Prophets at the Sanctuary of Congonhas, and Mestre Ataíde's ceiling painting at the Church of São Francisco de Assis in Ouro Preto.
+
+INTENT;Origin of the Baroque
+TOKENS;origin,origins,where,country,city,emerge,emerged,start,started,originate,originated,born,baroque
+RESPONSE;The Baroque started in Italy, mainly in Rome, in the context of the Counter-Reformation.
+RESPONSE;It was born in Rome and spread to Spain, Flanders, the Netherlands and the colonies, including Brazil.
+
+# -----------------------------------------------------------------------------
+# Impressionism
+# -----------------------------------------------------------------------------
+
+INTENT;Characteristics of Impressionism
+TOKENS;characteristic,characteristics,feature,features,style,technique,techniques,describe,tell,explain,about,impressionism,impressionist,impressionists
+RESPONSE;Impressionism tries to capture natural light and the passing moment, with loose, visible brushstrokes, pure colors placed side by side and painting outdoors (en plein air).
+RESPONSE;The Impressionists painted everyday scenes and landscapes, recording how light and color change throughout the day instead of focusing on precise outlines.
+
+INTENT;Artists of Impressionism
+TOKENS;artist,artists,painter,painters,sculptor,sculptors,who,painted,impressionism,impressionist,impressionists
+RESPONSE;The main Impressionists are Claude Monet, Pierre-Auguste Renoir, Edgar Degas, Camille Pissarro, Alfred Sisley and Berthe Morisot.
+RESPONSE;Claude Monet is the best-known name in Impressionism, alongside Renoir, Degas and Pissarro.
+
+INTENT;Period of Impressionism
+TOKENS;period,era,century,centuries,when,emerge,emerged,begin,began,end,ended,impressionism,impressionist,impressionists
+RESPONSE;Impressionism appeared in the 1860s and peaked in the 1870s and 1880s. The group's first exhibition was in 1874.
+RESPONSE;It's a movement from the second half of the 19th century. From 1886 on, it gave way to Post-Impressionism.
+
+INTENT;Works of Impressionism
+TOKENS;work,works,painting,paintings,piece,pieces,artwork,artworks,masterpiece,masterpieces,famous,impressionism,impressionist,impressionists
+RESPONSE;Impression, Sunrise (Monet, 1872), which gave the movement its name, Bal du moulin de la Galette (Renoir) and The Dance Class (Degas).
+RESPONSE;Monet's Water Lilies and Rouen Cathedral series, Luncheon of the Boating Party (Renoir) and Boulevard Montmartre (Pissarro).
+
+INTENT;Origin of Impressionism
+TOKENS;origin,origins,where,country,city,emerge,emerged,start,started,originate,originated,born,impressionism,impressionist,impressionists
+RESPONSE;Impressionism started in Paris, France, as a reaction against the academic art favored by the official Salon.
+RESPONSE;It was born in Paris. Rejected by the official Salon, the artists organized their own exhibition in 1874.
+
+# -----------------------------------------------------------------------------
+# Expressionism
+# -----------------------------------------------------------------------------
+
+INTENT;Characteristics of Expressionism
+TOKENS;characteristic,characteristics,feature,features,style,technique,techniques,describe,tell,explain,about,expressionism,expressionist,expressionists
+RESPONSE;Expressionism puts the artist's emotions ahead of reality: distorted shapes, strong and arbitrary colors and intense strokes to express anxiety and tension.
+RESPONSE;Instead of showing the world as it is, Expressionism shows how the artist feels about it, with distortion, violent color contrasts and themes like loneliness and fear.
+
+INTENT;Artists of Expressionism
+TOKENS;artist,artists,painter,painters,sculptor,sculptors,who,painted,expressionism,expressionist,expressionists
+RESPONSE;Edvard Munch (a forerunner), Ernst Ludwig Kirchner, Wassily Kandinsky, Franz Marc, Egon Schiele and Emil Nolde.
+RESPONSE;In Europe: Munch, Kirchner, Schiele and Kandinsky. In Brazil, Anita Malfatti and Lasar Segall brought in the Expressionist influence.
+
+INTENT;Period of Expressionism
+TOKENS;period,era,century,centuries,when,emerge,emerged,begin,began,end,ended,expressionism,expressionist,expressionists
+RESPONSE;Expressionism developed in the early 20th century, from around 1905 until the 1930s.
+RESPONSE;Its milestones are the groups Die Brücke (The Bridge), founded in 1905, and Der Blaue Reiter (The Blue Rider), founded in 1911.
+
+INTENT;Works of Expressionism
+TOKENS;work,works,painting,paintings,piece,pieces,artwork,artworks,masterpiece,masterpieces,famous,expressionism,expressionist,expressionists
+RESPONSE;The Scream (Edvard Munch, 1893), a forerunner of the movement, Blue Horse (Franz Marc) and Street, Dresden (Kirchner).
+RESPONSE;The Embrace (Egon Schiele), Composition VII (Kandinsky) and, in Brazil, A Boba, or The Fool (Anita Malfatti).
+
+INTENT;Origin of Expressionism
+TOKENS;origin,origins,where,country,city,emerge,emerged,start,started,originate,originated,born,expressionism,expressionist,expressionists
+RESPONSE;Expressionism started in Germany, with Die Brücke in Dresden and later Der Blaue Reiter in Munich.
+RESPONSE;It was born in Germany, but had forerunners such as the Norwegian Edvard Munch and the Dutch Vincent van Gogh.
+
+# -----------------------------------------------------------------------------
+# Cubism
+# -----------------------------------------------------------------------------
+
+INTENT;Characteristics of Cubism
+TOKENS;characteristic,characteristics,feature,features,style,technique,techniques,describe,tell,explain,about,cubism,cubist,cubists
+RESPONSE;Cubism breaks shapes down into geometric forms and shows an object from several points of view at once, leaving traditional perspective behind.
+RESPONSE;It had two phases: Analytic Cubism, which fragments the object using muted colors, and Synthetic Cubism, which is more colorful and introduced collage with paper and other materials.
+
+INTENT;Artists of Cubism
+TOKENS;artist,artists,painter,painters,sculptor,sculptors,who,painted,cubism,cubist,cubists
+RESPONSE;Cubism was created by Pablo Picasso and Georges Braque. Other important names are Juan Gris and Fernand Léger.
+RESPONSE;Pablo Picasso and Georges Braque are the founders. Juan Gris, Fernand Léger and Robert Delaunay also stood out.
+
+INTENT;Period of Cubism
+TOKENS;period,era,century,centuries,when,emerge,emerged,begin,began,end,ended,cubism,cubist,cubists
+RESPONSE;Cubism appeared around 1907 and had its main phase until 1914, with influence lasting into the 1920s.
+RESPONSE;The starting point is Picasso's Les Demoiselles d'Avignon, from 1907. World War I, in 1914, brought the main phase to an end.
+
+INTENT;Works of Cubism
+TOKENS;work,works,painting,paintings,piece,pieces,artwork,artworks,masterpiece,masterpieces,famous,cubism,cubist,cubists
+RESPONSE;Les Demoiselles d'Avignon (Picasso, 1907), Violin and Candlestick (Braque, 1910) and Still Life with Chair Caning (Picasso, 1912), considered the first collage.
+RESPONSE;Guernica (Picasso, 1937) uses the Cubist language to depict war. Houses at L'Estaque (Braque) and Portrait of Picasso (Juan Gris) are also well known.
+
+INTENT;Origin of Cubism
+TOKENS;origin,origins,where,country,city,emerge,emerged,start,started,originate,originated,born,cubism,cubist,cubists
+RESPONSE;Cubism started in Paris, France, with the Spanish Pablo Picasso and the French Georges Braque.
+RESPONSE;It was born in Paris, influenced by the work of Paul Cézanne and by African art.
+
+# -----------------------------------------------------------------------------
+# Surrealism
+# -----------------------------------------------------------------------------
+
+INTENT;Characteristics of Surrealism
+TOKENS;characteristic,characteristics,feature,features,style,technique,techniques,describe,tell,explain,about,surrealism,surrealist,surrealists
+RESPONSE;Surrealism explores the unconscious and dreams, with absurd and irrational images that are often painted in a very realistic way.
+RESPONSE;Influenced by Freud's psychoanalysis, Surrealism uses psychic automatism, creating without the control of reason, and combines elements that have nothing to do with each other in real life.
+
+INTENT;Artists of Surrealism
+TOKENS;artist,artists,painter,painters,sculptor,sculptors,who,painted,surrealism,surrealist,surrealists
+RESPONSE;Salvador Dalí, René Magritte, Max Ernst and Joan Miró. The writer André Breton was the leader of the movement.
+RESPONSE;The main Surrealists are Dalí, Magritte, Max Ernst, Joan Miró and Yves Tanguy. Frida Kahlo is often associated with the movement, although she rejected the label.
+
+INTENT;Period of Surrealism
+TOKENS;period,era,century,centuries,when,emerge,emerged,begin,began,end,ended,surrealism,surrealist,surrealists
+RESPONSE;Surrealism officially began in 1924 with the Surrealist Manifesto and peaked in the 1920s and 1930s.
+RESPONSE;It appeared in 1924 and lost strength after World War II, but it still influences art, film and advertising today.
+
+INTENT;Works of Surrealism
+TOKENS;work,works,painting,paintings,piece,pieces,artwork,artworks,masterpiece,masterpieces,famous,surrealism,surrealist,surrealists
+RESPONSE;The Persistence of Memory (Dalí, 1931), with its melting clocks, The Treachery of Images (Magritte, 1929), with "This is not a pipe", and The Harlequin's Carnival (Miró).
+RESPONSE;The Son of Man (Magritte, 1964), Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening (Dalí, 1944) and The Elephant Celebes (Max Ernst, 1921).
+
+INTENT;Origin of Surrealism
+TOKENS;origin,origins,where,country,city,emerge,emerged,start,started,originate,originated,born,surrealism,surrealist,surrealists
+RESPONSE;Surrealism started in Paris, growing out of Dada, and was led by the writer André Breton.
+RESPONSE;It was born in Paris, France, and later spread across Europe and the Americas, especially when many artists moved to the United States during World War II.
